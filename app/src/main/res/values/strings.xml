@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">은행 알림 기록</string>
+    <string name="service_label">은행 알림 감지 서비스</string>
+
+    <string name="intro_text">기업은행·토스 등 은행 알림이 뜰 때만 OS가 잠깐 깨워서 알림 내용을 기록하고 비공개 Google Drive(Apps Script)로 보냅니다. 앱을 계속 켜 둘 필요가 없어 배터리·성능 부담이 거의 없습니다.</string>
+
+    <string name="section_permission">1. 알림 접근 권한</string>
+    <string name="permission_desc">알림 접근 권한을 켜야 은행 앱 알림을 읽을 수 있습니다. 설정 화면에서 [은행 알림 기록]을 켜 주세요.</string>
+    <string name="permission_on">알림 접근 권한: 허용됨 ✅</string>
+    <string name="permission_off">알림 접근 권한: 꺼짐 ❌ — 아래 버튼으로 켜 주세요</string>
+    <string name="btn_open_permission">알림 접근 권한 설정 열기</string>
+
+    <string name="section_drive">2. Google Drive(Apps Script) 연결</string>
+    <string name="drive_desc">google-drive-webhook/Code.gs 를 Google Apps Script에 붙여 넣고 [웹 앱]으로 배포한 뒤 나온 주소(https://script.google.com/macros/s/.../exec)를 붙여 넣으세요. 3분 배포 절차는 README.md에 있습니다.</string>
+    <string name="hint_webhook">https://script.google.com/macros/s/.../exec</string>
+    <string name="hint_secret">보안 토큰(secret, 선택) – Code.gs의 SECRET 값과 같게</string>
+    <string name="btn_save">저장</string>
+    <string name="btn_test">테스트 전송</string>
+    <string name="test_idle">[테스트 전송]을 누르면 Google Drive 시트에 테스트 행이 추가되는지 확인할 수 있습니다.</string>
+    <string name="test_sending">전송 중...</string>
+    <string name="test_success">✅ 전송 성공 (HTTP %1$d)\n%2$s</string>
+    <string name="test_failure">❌ 전송 실패 (HTTP %1$d)\n%2$s</string>
+
+    <string name="section_filter">3. 감지할 앱·키워드</string>
+    <string name="label_packages">대상 앱 패키지 (한 줄에 하나)</string>
+    <string name="label_keywords">키워드 (쉼표 또는 | 로 구분)</string>
+    <string name="cb_keyword_filter">위 키워드가 들어간 알림만 기록</string>
+    <string name="cb_enabled">알림 기록 켜기</string>
+
+    <string name="section_records">4. 최근 기록</string>
+    <string name="btn_refresh">새로고침</string>
+    <string name="btn_share_csv">CSV 내보내기·공유</string>
+    <string name="records_empty">아직 기록된 은행 알림이 없어요.\n\n알림 접근 권한을 허용하면 기업은행·토스 알림이 올 때마다 여기에 표시됩니다.</string>
+    <string name="records_count">최근 기록 %1$d건 (최대 %2$d건 표시, 전체는 CSV/JSONL에 저장)</string>
+    <string name="log_path">저장 위치: %1$s</string>
+    <string name="btn_clear">폰에 저장된 기록 지우기</string>
+
+    <string name="dialog_clear_title">기록 삭제</string>
+    <string name="dialog_clear_message">폰에 저장된 은행 알림 기록(최근 50건 + JSONL/CSV)을 모두 지울까요?\n이미 Google Drive로 보낸 기록은 시트에 그대로 남습니다.</string>
+    <string name="dialog_clear_ok">삭제</string>
+    <string name="dialog_clear_cancel">취소</string>
+    <string name="toast_saved">저장했어요.</string>
+    <string name="toast_url_invalid">웹훅 URL은 https:// 로 시작해야 해요.</string>
+    <string name="toast_cleared">폰에 저장된 기록을 지웠어요.</string>
+</resources>

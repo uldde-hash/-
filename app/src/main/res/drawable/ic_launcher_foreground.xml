@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 은행 건물 모양 아이콘 (적응형 아이콘 안전 영역 중앙) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24L88,44L20,44Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,48h9v26h-9z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49.5,48h9v26h-9z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,48h9v26h-9z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,78h68v7h-68z" />
+</vector>
